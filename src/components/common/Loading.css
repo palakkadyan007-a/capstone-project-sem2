@@ -1,0 +1,33 @@
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.loading-spinner {
+  border-radius: 50%;
+  border: 3px solid var(--border-color);
+  border-top-color: var(--accent-primary);
+}
+
+.loading-small .loading-spinner {
+  width: 20px;
+  height: 20px;
+}
+
+.loading-medium .loading-spinner {
+  width: 32px;
+  height: 32px;
+}
+
+.loading-large .loading-spinner {
+  width: 48px;
+  height: 48px;
+}
+
+.loading-text {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
